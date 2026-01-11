@@ -1,0 +1,50 @@
+ :root {
+      --bg: #36040d;        /* slate-900 */
+      --card: #111827;      /* gray-900 */
+      --text: #e5e7eb;      /* gray-200 */
+      --muted: #9ca3af;     /* gray-400 */
+      --accent: #38bdf8;    /* sky-400 */
+      --danger: #ef4444;    /* red-500 */
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #020617, var(--bg)); color: var(--text);
+    }
+    header {
+      padding: 16px; position: sticky; top: 0; backdrop-filter: blur(6px);
+      background: rgba(2,6,23,.75); border-bottom: 1px solid #1f2937; z-index: 10;
+    }
+    .container { max-width: 1200px; margin: auto; padding: 16px; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    input, select, button {
+      padding: 10px 12px; border-radius: 10px; border: 1px solid #1f2937;
+      background: #36040d; color: var(--text);
+    }
+    input::placeholder { color: var(--muted); }
+    button { cursor: pointer; background: #020617; }
+    button.primary { background: linear-gradient(135deg, #0284c7, var(--accent)); border: none; color: #020617; font-weight: 600; }
+    button.primary:hover { filter: brightness(1.05); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
+    }
+    .card {
+      background: linear-gradient(180deg, #020617, var(--card)); border: 1px solid #1f2937;
+      border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      display: flex; flex-direction: column;
+    }
+    .poster { aspect-ratio: 2/3; background: #020617; display: flex; align-items: center; justify-content: center; }
+    .poster img { width: 100%; height: 100%; object-fit: cover; }
+    .content { padding: 12px; display: grid; gap: 8px; }
+    .title { font-size: 1rem; font-weight: 700; }
+    .meta { font-size: .85rem; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge { border: 1px solid #1f2937; border-radius: 999px; padding: 2px 8px; }
+    .plot { font-size: .9rem; color: #d1d5db; }
+    .rating { font-weight: 700; color: #fde047; }
+    .error { color: var(--danger); margin: 12px 0; }
+    footer { border-top: 1px solid #1f2937; color: var(--muted); }
+    @media (max-width: 640px) {
+      header .row { gap: 9px; }
+      .plot { display: none; }
+    }
+  

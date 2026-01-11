@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="row">
+        <input id="query" type="text" placeholder="Search movie title…" />
+        <button class="primary" id="searchBtn">Search</button>
+        <select id="sort">
+          <option value="">Sort</option>
+          <option value="year_desc">year ↓</option>
+          <option value="year_asc">Year ↑</option>
+          <option value="rating_desc">Rating ↓</option>
+          <option value="rating_asc">Rating ↑</option>
+        </select>
+      </div>
+      <div id="message" class="error"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="results" class="grid"></div>
+  </main>
+
+  <footer>
+    <div class="container">Movie Explorer • OMDb API</div>
+  </footer>
+
+  
+</body>
+<script src="script.js"></script>
+</html>
